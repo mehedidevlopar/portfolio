@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mehedi | Freelance Web Developer</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial;}
+body{background:#0f172a;color:#fff;scroll-behavior:smooth;}
+
+nav{
+position:fixed;
+width:100%;
+background:#111827;
+padding:15px;
+display:flex;
+justify-content:center;
+gap:25px;
+z-index:1000;
+}
+
+nav a{
+color:#38bdf8;
+text-decoration:none;
+font-weight:bold;
+}
+
+header{
+height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+header h1{font-size:32px;}
+header p{margin:10px 0 20px;}
+
+.btn{
+padding:10px 20px;
+background:#38bdf8;
+border:none;
+border-radius:8px;
+font-weight:bold;
+cursor:pointer;
+}
+
+section{
+padding:80px 20px;
+text-align:center;
+}
+
+.card{
+background:#1e293b;
+margin:20px auto;
+padding:25px;
+max-width:500px;
+border-radius:12px;
+transition:0.3s;
+}
+
+.card:hover{transform:scale(1.05);}
+
+.progress{
+background:#334155;
+border-radius:20px;
+overflow:hidden;
+margin:10px 0;
+}
+
+.progress-bar{
+height:12px;
+background:#38bdf8;
+}
+
+footer{
+text-align:center;
+padding:20px;
+opacity:0.6;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#services">Services</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<header id="home">
+<h1>Hi, I'm Mehedi 👋</h1>
+<p>Freelance Web Developer from Bangladesh 🇧🇩</p>
+<button class="btn">Hire Me</button>
+</header>
+
+<section id="services">
+<h2>My Services</h2>
+
+<div class="card">
+<h3>Website Design</h3>
+<p>Modern & Responsive Website Design</p>
+</div>
+
+<div class="card">
+<h3>Landing Page</h3>
+<p>High Converting Landing Pages</p>
+</div>
+
+<div class="card">
+<h3>Bug Fixing</h3>
+<p>Fix HTML/CSS/JS Issues</p>
+</div>
+</section>
+
+<section id="skills">
+<h2>My Skills</h2>
+
+<p>HTML</p>
+<div class="progress">
+<div class="progress-bar" style="width:90%"></div>
+</div>
+
+<p>CSS</p>
+<div class="progress">
+<div class="progress-bar" style="width:85%"></div>
+</div>
+
+<p>JavaScript</p>
+<div class="progress">
+<div class="progress-bar" style="width:70%"></div>
+</div>
+</section>
+
+<section id="projects">
+<h2>My Projects</h2>
+
+<div class="card">
+<h3>Portfolio Website</h3>
+<p>Personal Branding Website</p>
+</div>
+
+<div class="card">
+<h3>Business Landing Page</h3>
+<p>Responsive Business Site</p>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Me</h2>
+<p>Email: mehedi199k@email.com</p>
+<button class="btn" onclick="alert('Message Sent!')">Send Message</button>
+</section>
+
+<footer>
+© 2026 Mehedi | Freelance Web Developer
+</footer>
+
+</body>
+                              </html>
